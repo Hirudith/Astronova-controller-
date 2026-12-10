@@ -1,0 +1,4 @@
+# simulation outputs
+*.vvp
+*.vcd
+*.fst
